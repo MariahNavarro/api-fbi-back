@@ -2,8 +2,3 @@
 /.vscode/
 /.idea/
 *.iml
-node_modules/
-.expo/
-dist/
-web-build/
-npm-debug.log*
